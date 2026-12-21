@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.2.6 — 2026-12-22
+
+**New**
+- ATEM control over the HyperDeck protocol: each replay output can be a HyperDeck for an ATEM switcher - clip list (updates by itself when clips change), cue, play, play backwards and stop from the ATEM. The HyperDeck address is a dropdown in SETTINGS › Outputs listing this PC's IP addresses (an ATEM always uses port 9993, so give each output its own IP address on the network card). The output card shows who is connected, or why it isn't listening; addresses that aren't on the PC yet are retried every 5 seconds.
+
+**Improved**
+- Smoother scrubbing: decoders start in the background, so the picture never stops while one starts; shuttling across 200 % keeps showing pictures until the new decoder is ready; scrubbing faster than the PC decodes shows the newest picture on the way instead of freezing; reverse keeps decoding through speed changes.
+- Smoother playback: frames leave the app on an exactly even clock (NDI, screen outputs - one frame more latency), and the preview windows follow the output's frames.
+
+## 1.2.5 — 2026-11-14
+
+**Improved**
+- Other computers and tablets get only the CLIPS page (`http://<replay-pc>:<port>/clips`): clips, media, playlists and stores. The main controls, settings, multiview, outputs and picture streams stay on the replay PC, so nothing on the network can disturb the replay engine. Bitfocus Companion keeps working.
+
 ## 1.2.4 — 2026-11-14
 
 **New**
